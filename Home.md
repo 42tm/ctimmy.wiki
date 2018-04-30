@@ -9,7 +9,7 @@ Here's the list of changed contents from Timmy Pascal v1.0 (Not include code sty
 |:-----:|:-----:|---|
 |`TTimmy`|`timmy`||
 |`TTimmy.Init`|`timmy::timmy()`|Change from function to constructor. There's no return value|
-|`TTimmy.Initialized`|✘|`TTimmy.Init;` is changed, and this variable is d|
+|`TTimmy.Initialized`|✘|`TTimmy.Init;` is changed|
 |`TTimmy.Add(string, string)`<br>`TTimmy.Add(string, string, char, char)`|`timmy::add(std:string, std::string, char, char)`|Merge two functions into one using defualt value|
 |`TTimmy.Update`|✘|`std::vector` can be resized automatically|
 
