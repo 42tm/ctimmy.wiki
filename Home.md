@@ -2,8 +2,8 @@ Welcome to the ctimmy wiki!
 
 For most of syntax, see [Timmy Pascal](https://github.com/42tm/timmy/blob/master/README.md)
 
-### v1.0-beta
-Here's the list of changed contents from Timmy Pascal v1.0 (Not include code style):
+### Latest version change (v1.0-beta):
+Changed contents from Timmy Pascal v1.0 (Not include code style):
 
 |In timmy|In ctimmy|Description|
 |:-----:|:-----:|---|
