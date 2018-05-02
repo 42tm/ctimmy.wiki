@@ -3,7 +3,6 @@ Welcome to the ctimmy wiki!
 For most of syntax, see [Timmy Pascal](https://github.com/42tm/timmy/blob/master/README.md)
 
 ## Latest version change (v1.1.0):
-Changed contents from Timmy Pascal v1.1.0:
 
 ### Changed contents:
 
