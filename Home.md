@@ -2,21 +2,17 @@ Welcome to the ctimmy wiki!
 
 For most of syntax, see [Timmy Pascal](https://github.com/42tm/timmy/blob/master/README.md)
 
-## Latest version change (v1.1.0):
+## Latest commit changes (`master` branch):
 
 ### Changed contents:
 
-|In timmy|In ctimmy|Description|
+|In Timmy|In ctimmy|Description|
 |:-----:|:-----:|---|
-|`TTimmy`|`timmy`||
-|`TTimmy.Init`|`timmy::timmy()`|Change from function to constructor. There's no return value.|
-|`TTimmy.Initialized`|:x:|`TTimmy.Init` is deprecated.|
-|`TTimmy.Add(string, string)`<br>`TTimmy.Add(string, string, char, char)`|`timmy::add(std:string, std::string, char, char)`|Merge two functions into one using default value.|
-|`TTimmy.Update`|:x:|`std::vector` can be resized automatically.|
-|`TTimmy.Remove(string)`<br>`TTimmy.Remove(string, char)`|`timmy::remove(std:string, char)`|Merge two functions into one using default value.|
+|`TTimmy = Object`|`class timmy`||
+|`PStr = ^String;`|:x:|Use `std::string *` directly|
+|`PStrArray = Array of PStr;`|`std::vector<std::string *> pStrArray`||
+|`Function CompareStrArrays(ArrayA, ArrayB: TStrArray): Boolean;`|:x:|Use `operator==` to compare instead|
+|`Constructor TTimmy.Init()`|`timmy::timmy()`||
+|`nOfEntries : Integer`|`size_t nOfEntries`|Compatible with `.size()`|
+|`Function Remove (AIndex: Integer): Integer;`|`int remove(size_t);`||
 
-### List of unused error code:
-
-|Code|Description|
-|:---:|---|
-|101|`TTimmy.Init` is deprecated|
